@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "design-comparison",
+    "slug": "design-comparison",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "platforms": ["ios", "android", "web"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.designcomparison.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
